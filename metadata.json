@@ -1,0 +1,5 @@
+{
+  "name": "Cricket Scorer Pro",
+  "description": "A simple and intuitive cricket scoring application to track runs, wickets, and overs.",
+  "requestFramePermissions": []
+}
